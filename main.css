@@ -1,0 +1,28 @@
+/* Elements  */
+html {
+    width: 100%;
+    height: 100%;
+}
+section {
+    width: 90vw;
+    height: 100%;
+}
+/* Color Scheme */
+.dusk-blue {
+    color: #304c89;
+}
+.dusk-blue-bg {
+    background-color: #304c89;
+}
+.dry-sage {
+    color: #BAB185;
+}
+.dry-sage-bg {
+    background-color: #BAB185;
+}
+.cornflower-blue {
+    color: #648de5
+}
+.cornflower-blue-bg {
+    background-color: #648de5
+}
